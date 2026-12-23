@@ -17,7 +17,7 @@
 | --- | --- | --- | --- |
 | 0 (stdlib only) | `http://127.0.0.1:8139` | `>=3.10` | MIT |
 
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/producthunt-connector](https://zoth.nullai.tech/tools/producthunt-connector)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/producthunt-connector](https://zoth.tech/tools/producthunt-connector)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8139`
 - **Runtime Dependencies**: Zero external Python runtime packages (100% Python `stdlib`)
 - **License**: MIT (100% free and open-source)
@@ -31,7 +31,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/producthunt-connector.git
+git clone https://github.com/NullAITech/producthunt-connector.git
 cd producthunt-connector
 python3 -m pip install -e .
 
